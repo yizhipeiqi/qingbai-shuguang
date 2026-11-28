@@ -89,6 +89,8 @@ python -m http.server 8080
 
 参与前请阅读 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
+后续接手、换模型或换开发环境时，请先阅读 [docs/HANDOFF.md](./docs/HANDOFF.md)，其中说明了文件职责、路由、数据结构与修改入口。
+
 ## 数据说明
 
 当前所有古柏资料、文化介绍、讲解词等内容均为**演示示例数据**，仅用于展示平台功能；正式使用前需由专业团队考证与授权。

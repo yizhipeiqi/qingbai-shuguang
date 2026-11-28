@@ -1,12 +1,7 @@
 {
-  "description": "WorkBuddy 原生微信小程序基础模板",
+  "description": "青柏蜀光 · 原生微信小程序配套前端",
   "packOptions": {
-    "ignore": [
-      {
-        "type": "folder",
-        "value": ".workbuddy"
-      }
-    ],
+    "ignore": [],
     "include": []
   },
   "setting": {
@@ -18,6 +13,6 @@
   },
   "compileType": "miniprogram",
   "appid": "touristappid",
-  "projectname": "workbuddy-native-basic",
+  "projectname": "qingbai-shuguang",
   "miniprogramRoot": "./"
 }
