@@ -17,6 +17,15 @@
 
 ## 快速开始
 
+> 仓库地址：https://github.com/yizhipeiqi/qingbai-shuguang （私有仓库，仅账号持有者及被邀请的协作者可见）
+
+克隆仓库：
+
+```bash
+git clone https://github.com/yizhipeiqi/qingbai-shuguang.git
+cd qingbai-shuguang
+```
+
 ### Web 主站
 
 直接用浏览器打开 `web/index.html` 即可体验；或启动本地服务器：
