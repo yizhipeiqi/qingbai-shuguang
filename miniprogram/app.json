@@ -1,0 +1,33 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/cypress/cypress",
+    "pages/forum/forum",
+    "pages/profile/profile",
+    "pages/cypress-detail/cypress-detail",
+    "pages/post-detail/post-detail"
+  ],
+  "window": {
+    "navigationBarTitleText": "青柏蜀光",
+    "navigationBarBackgroundColor": "#123b27",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f8f5ed",
+    "backgroundTextStyle": "dark",
+    "enablePullDownRefresh": false
+  },
+  "tabBar": {
+    "color": "#8a958d",
+    "selectedColor": "#256b47",
+    "backgroundColor": "#fffdf8",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/cypress/cypress", "text": "古柏" },
+      { "pagePath": "pages/forum/forum", "text": "论坛" },
+      { "pagePath": "pages/profile/profile", "text": "我的" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

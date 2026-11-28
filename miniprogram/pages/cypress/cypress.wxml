@@ -1,0 +1,57 @@
+<view class="page">
+  <view class="hero-banner">
+    <text class="hero-eyebrow">千年蜀道 · 古柏苍苍</text>
+    <text class="hero-title">古柏数字平台</text>
+    <text class="hero-sub">档案 · 文化 · 语音导览 · 知识库 · 讲解词库 · 研学课程</text>
+  </view>
+
+  <!-- 功能入口 -->
+  <view class="feature-grid">
+    <view class="feature-item" wx:for="{{features}}" wx:key="key" data-key="{{item.key}}" bindtap="onFeature">
+      <text class="fi-icon">{{item.icon}}</text>
+      <text class="fi-name">{{item.name}}</text>
+    </view>
+  </view>
+
+  <!-- 分类筛选 -->
+  <view class="section-title">古柏档案<text class="section-sub">共 {{filtered.length}} 株</text></view>
+  <scroll-view scroll-x class="cat-scroll">
+    <view class="cat-chip {{cat === item ? 'active' : ''}}" wx:for="{{cats}}" wx:key="*this" data-cat="{{item}}" bindtap="setCat">{{item}}</view>
+  </scroll-view>
+
+  <!-- 档案列表 -->
+  <view class="card cypress-card" wx:for="{{filtered}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+    <view class="ph {{item.tone}} cypress-thumb">{{item.label}}</view>
+    <view class="cy-info">
+      <view class="row between">
+        <text class="cy-name">{{item.name}}</text>
+        <text class="badge">{{item.status}}</text>
+      </view>
+      <text class="cy-code">{{item.code}} · {{item.cat}}</text>
+      <text class="cy-desc clamp2">{{item.desc}}</text>
+      <view class="row between cy-foot">
+        <text class="cy-loc">📍 {{item.loc}}</text>
+        <text class="cy-age">{{item.age}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="state-card" wx:if="{{filtered.length === 0}}">
+    <text class="state-icon">○</text>
+    <text class="state-title">暂无古柏档案</text>
+    <text class="small muted">换个分类试试</text>
+  </view>
+
+  <!-- 语音导览推荐 -->
+  <view class="section-title">语音导览<text class="section-sub">边走边听</text></view>
+  <view class="card">
+    <view class="audio-item" wx:for="{{audios}}" wx:key="id">
+      <view class="play-btn" data-id="{{item.id}}" bindtap="playAudio">▶</view>
+      <view class="grow">
+        <text class="audio-title">{{item.title}}</text>
+        <text class="audio-desc">{{item.script}}</text>
+      </view>
+      <text class="audio-dur">{{item.duration}}</text>
+    </view>
+  </view>
+</view>

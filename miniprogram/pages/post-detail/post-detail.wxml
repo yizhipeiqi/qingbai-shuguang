@@ -1,0 +1,51 @@
+<view class="page" wx:if="{{post}}">
+  <view class="card">
+    <view class="row between">
+      <view class="row gap">
+        <view class="avatar">{{post.authorFirst}}</view>
+        <view>
+          <text class="pd-author">{{post.author}}</text>
+          <text class="small muted">{{post.date}}</text>
+        </view>
+      </view>
+      <text class="badge badge-gold">{{post.boardName}}</text>
+    </view>
+    <text class="pd-title">{{post.title}}</text>
+    <text class="pd-content">{{post.content}}</text>
+    <view class="row wrap tag-row">
+      <text class="tag" wx:for="{{post.tags}}" wx:key="*this">#{{item}}</text>
+    </view>
+    <view class="row gap actions">
+      <view class="btn like-btn {{post.liked ? 'liked' : ''}}" bindtap="toggleLike">♡ {{post.likes}} 赞</view>
+      <view class="btn btn-outline" bindtap="focusComment">💬 评论</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <text class="pd-label">评论（{{comments.length}}）</text>
+    <view class="comment" wx:for="{{comments}}" wx:key="id">
+      <view class="avatar" style="width:52rpx;height:52rpx;font-size:22rpx">{{item.authorFirst}}</view>
+      <view class="grow">
+        <view class="row between">
+          <text class="cm-author">{{item.author}}</text>
+          <text class="small muted">{{item.date}}</text>
+        </view>
+        <text class="cm-text">{{item.text}}</text>
+      </view>
+    </view>
+    <view class="state-card" wx:if="{{comments.length === 0}}">
+      <text class="small muted">还没有评论，来发表第一条吧</text>
+    </view>
+  </view>
+
+  <!-- 评论输入 -->
+  <view class="comment-bar">
+    <input class="comment-input" placeholder="写下你的想法…" value="{{commentText}}" bindinput="onCommentInput" confirm-type="send" bindconfirm="submitComment" />
+    <button class="btn btn-primary btn-sm" bindtap="submitComment">发送</button>
+  </view>
+</view>
+
+<view class="state-card" wx:else>
+  <text class="state-icon">○</text>
+  <text class="state-title">未找到帖子</text>
+</view>

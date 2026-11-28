@@ -1,0 +1,53 @@
+<view class="page">
+  <!-- 品牌横幅 -->
+  <view class="hero-banner">
+    <text class="hero-eyebrow">青少年护柏 · 数字传承平台</text>
+    <text class="hero-title">青柏蜀光\n<text class="gold">让古柏说话</text></text>
+    <text class="hero-sub">以「讲解队 · 研学课程 · 数字平台」三位一体，守护蜀道千年古柏，传承中华文脉。</text>
+    <view class="hero-stats">
+      <view class="hstat"><text class="hs-num">{{stats.talks}}</text><text class="hs-label">公益讲解</text></view>
+      <view class="hstat"><text class="hs-num">{{stats.students}}</text><text class="hs-label">服务青少年</text></view>
+      <view class="hstat"><text class="hs-num">{{stats.courses}}</text><text class="hs-label">研学课程</text></view>
+    </view>
+  </view>
+
+  <!-- 四大模块 -->
+  <view class="section-title">四大模块<text class="section-sub">一体传承</text></view>
+  <view class="module-grid">
+    <view class="module-card" wx:for="{{modules}}" wx:key="key" data-key="{{item.key}}" bindtap="goTab">
+      <view class="module-icon {{item.tone}}">{{item.icon}}</view>
+      <text class="module-name">{{item.name}}</text>
+      <text class="module-desc">{{item.desc}}</text>
+      <text class="module-link">{{item.link}} ›</text>
+    </view>
+  </view>
+
+  <!-- 古柏精选 -->
+  <view class="section-title">古柏精选<text class="section-sub">穿越千年的绿色活化石</text></view>
+  <scroll-view scroll-x class="cypress-scroll">
+    <view class="cypress-mini" wx:for="{{featured}}" wx:key="id" data-id="{{item.id}}" bindtap="goCypressDetail">
+      <view class="ph {{item.tone}} cypress-thumb">{{item.label}}</view>
+      <text class="cm-name">{{item.name}}</text>
+      <text class="cm-meta">{{item.age}} · {{item.loc}}</text>
+    </view>
+  </scroll-view>
+
+  <!-- 社区新声 -->
+  <view class="section-title">社区新声<text class="section-sub">来自护柏一线的声音</text></view>
+  <view class="card">
+    <view class="post-mini" wx:for="{{posts}}" wx:key="id" data-id="{{item.id}}" bindtap="goPostDetail">
+      <text class="pm-dot">•</text>
+      <view class="grow">
+        <text class="pm-title ellipsis">{{item.title}}</text>
+        <text class="pm-meta">{{item.author}} · {{item.date}} · ♡ {{item.likes}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 行动横幅 -->
+  <view class="cta-banner">
+    <text class="cta-title">青柏传薪火，蜀光照青春</text>
+    <text class="cta-sub">这是一堂行走的思政课，更是一场青春的接力。</text>
+    <button class="btn btn-gold cta-btn" bindtap="goForum">加入社区，一起守护</button>
+  </view>
+</view>

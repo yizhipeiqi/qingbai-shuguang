@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="profile-hero">
+    <view class="avatar avatar-gold profile-avatar">{{avatarText}}</view>
+    <view class="grow">
+      <text class="profile-name">{{displayNickname}}</text>
+      <text class="level-badge">{{user.level}}</text>
+      <text class="profile-bio">{{displayIntro}}</text>
+    </view>
+  </view>
+
+  <view class="stat-grid">
+    <view class="stat-cell"><text class="sc-num">{{stats.talks}}</text><text class="sc-label">公益讲解</text></view>
+    <view class="stat-cell"><text class="sc-num">{{stats.students}}</text><text class="sc-label">服务青少年</text></view>
+    <view class="stat-cell"><text class="sc-num">{{myPosts}}</text><text class="sc-label">发布帖子</text></view>
+    <view class="stat-cell"><text class="sc-num">{{favCount}}</text><text class="sc-label">我的收藏</text></view>
+  </view>
+
+  <view class="xp-card">
+    <view class="row between">
+      <text class="small muted">成长值</text>
+      <text class="small text-green">{{user.xp}} / 1000</text>
+    </view>
+    <view class="progress"><view class="progress-bar" style="width:{{xpPercent}}%"></view></view>
+  </view>
+
+  <view class="card menu-card" wx:for="{{menuGroups}}" wx:for-item="group" wx:key="key">
+    <view class="menu-group-title">{{group.title}}</view>
+    <view class="menu-item" wx:for="{{group.items}}" wx:for-item="item" wx:key="key" data-key="{{item.key}}" data-path="{{item.path}}" bindtap="handleMenuTap">
+      <text class="menu-icon">{{item.icon}}</text>
+      <text class="menu-text grow">{{item.text}}</text>
+      <text class="menu-arrow">›</text>
+    </view>
+  </view>
+
+  <view class="footer-note">青柏蜀光 · 守护千年绿荫，传承中华文脉</view>
+</view>

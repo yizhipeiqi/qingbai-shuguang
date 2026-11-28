@@ -1,0 +1,36 @@
+.feature-grid { display: flex; flex-wrap: wrap; gap: 12rpx; margin: 24rpx 0 8rpx; }
+.feature-item {
+  width: calc(25% - 9rpx); box-sizing: border-box;
+  background: #fffdf8; border: 1rpx solid #e2ddd0; border-radius: 16rpx;
+  padding: 20rpx 8rpx; text-align: center;
+}
+.fi-icon { display: block; font-size: 36rpx; line-height: 1.2; }
+.fi-name { display: block; font-size: 21rpx; color: #345040; margin-top: 8rpx; }
+
+.cat-scroll { white-space: nowrap; width: 100%; margin-bottom: 20rpx; }
+.cat-chip {
+  display: inline-block; padding: 8rpx 24rpx; margin-right: 12rpx;
+  border-radius: 999rpx; border: 1rpx solid #e2ddd0;
+  background: #fffdf8; color: #6f7c72; font-size: 24rpx;
+}
+.cat-chip.active { background: #1b5136; border-color: #1b5136; color: #fff; font-weight: 600; }
+
+.cypress-card { display: flex; gap: 20rpx; padding: 18rpx; }
+.cypress-thumb { width: 150rpx; height: 180rpx; font-size: 26rpx; flex-shrink: 0; }
+.cy-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.cy-name { font-size: 30rpx; font-weight: 700; color: #16251d; }
+.cy-code { font-size: 20rpx; color: #9aa69d; margin-top: 2rpx; }
+.cy-desc { font-size: 23rpx; color: #6f7c72; line-height: 1.6; margin-top: 10rpx; }
+.cy-foot { margin-top: auto; padding-top: 12rpx; }
+.cy-loc { font-size: 21rpx; color: #6f7c72; }
+.cy-age { font-size: 21rpx; color: #256b47; font-weight: 600; }
+
+.audio-item { display: flex; align-items: center; gap: 16rpx; padding: 16rpx 0; border-bottom: 1rpx dashed #e2ddd0; }
+.audio-item:last-child { border-bottom: none; }
+.play-btn {
+  width: 60rpx; height: 60rpx; border-radius: 50%; background: #1b5136; color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 24rpx; flex-shrink: 0;
+}
+.audio-title { display: block; font-size: 26rpx; font-weight: 600; color: #24382c; }
+.audio-desc { display: block; font-size: 21rpx; color: #9aa69d; margin-top: 4rpx; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.audio-dur { font-size: 21rpx; color: #8a958d; }

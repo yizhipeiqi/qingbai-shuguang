@@ -1,0 +1,53 @@
+<view class="page" wx:if="{{cypress}}">
+  <view class="ph {{cypress.tone}} detail-cover">{{cypress.label}}</view>
+
+  <view class="card">
+    <view class="row between">
+      <view class="row gap">
+        <text class="badge">{{cypress.status}}</text>
+        <text class="badge badge-gold">{{cypress.cat}}</text>
+      </view>
+      <text class="small muted">{{cypress.code}}</text>
+    </view>
+    <text class="detail-name">{{cypress.name}}</text>
+    <text class="detail-loc">📍 {{cypress.loc}}</text>
+
+    <view class="detail-grid">
+      <view class="dcell"><text class="dc-label">树龄</text><text class="dc-value">{{cypress.age}}</text></view>
+      <view class="dcell"><text class="dc-label">树高</text><text class="dc-value">{{cypress.height}}</text></view>
+      <view class="dcell"><text class="dc-label">胸围</text><text class="dc-value">{{cypress.girth}}</text></view>
+      <view class="dcell"><text class="dc-label">保护级别</text><text class="dc-value">{{cypress.status}}</text></view>
+    </view>
+
+    <text class="detail-label">古柏介绍</text>
+    <text class="detail-desc">{{cypress.desc}}</text>
+
+    <view class="row wrap tag-row">
+      <text class="tag" wx:for="{{cypress.tags}}" wx:key="*this">#{{item}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <text class="detail-label">语音导览</text>
+    <view class="row between guide-row">
+      <view class="row gap">
+        <view class="play-btn">▶</view>
+        <view>
+          <text class="guide-title">{{cypress.name}} · 语音讲解</text>
+          <text class="small muted">专业讲解词，边走边听</text>
+        </view>
+      </view>
+    </view>
+    <button class="btn btn-outline guide-btn" bindtap="playGuide">▶ 播放讲解</button>
+  </view>
+
+  <view class="row gap actions">
+    <button class="btn {{faved ? 'btn-gold' : 'btn-primary'}} grow" bindtap="toggleFav">{{faved ? '★ 已收藏' : '☆ 收藏古柏'}}</button>
+    <button class="btn btn-outline grow" bindtap="goForum">去论坛交流</button>
+  </view>
+</view>
+
+<view class="state-card" wx:else>
+  <text class="state-icon">○</text>
+  <text class="state-title">未找到古柏档案</text>
+</view>

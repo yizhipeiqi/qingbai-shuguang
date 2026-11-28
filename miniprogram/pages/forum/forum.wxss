@@ -1,0 +1,36 @@
+.board-scroll { white-space: nowrap; width: 100%; margin: 24rpx 0 20rpx; }
+.board-chip {
+  display: inline-block; padding: 8rpx 24rpx; margin-right: 12rpx;
+  border-radius: 999rpx; border: 1rpx solid #e2ddd0;
+  background: #fffdf8; color: #6f7c72; font-size: 24rpx;
+}
+.board-chip.active { background: #1b5136; border-color: #1b5136; color: #fff; font-weight: 600; }
+
+.post-card { padding: 24rpx; }
+.post-title { display: block; font-size: 30rpx; font-weight: 600; color: #16251d; line-height: 1.5; margin: 12rpx 0 6rpx; }
+.post-excerpt { display: block; font-size: 24rpx; color: #8a958d; line-height: 1.6; margin-bottom: 16rpx; }
+.post-foot { padding-top: 14rpx; border-top: 1rpx dashed #e2ddd0; }
+.post-metrics { gap: 16rpx; }
+
+.floating-btn {
+  position: fixed; right: 32rpx; bottom: 48rpx;
+  box-shadow: 0 8rpx 24rpx rgba(27,81,54,.3); padding: 16rpx 32rpx;
+}
+.floating-btn::after { border: none; }
+
+.mask { position: fixed; inset: 0; background: rgba(13,43,28,.5); z-index: 100; }
+.sheet {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 101;
+  background: #fffdf8; border-radius: 32rpx 32rpx 0 0;
+  padding: 32rpx 32rpx 48rpx; max-height: 85vh; overflow-y: auto;
+}
+.sheet-title { display: block; font-size: 32rpx; font-weight: 700; color: #16251d; margin-bottom: 24rpx; }
+.field { margin-bottom: 20rpx; }
+.field-label { display: block; font-size: 24rpx; font-weight: 600; color: #345040; margin-bottom: 8rpx; }
+.field-input, .field-textarea, .picker-view {
+  width: 100%; box-sizing: border-box;
+  padding: 16rpx 20rpx; border: 1rpx solid #cfc8b7; border-radius: 12rpx;
+  background: #fff; font-size: 26rpx; color: #16251d;
+}
+.field-textarea { min-height: 180rpx; line-height: 1.6; }
+.sheet-actions { margin-top: 24rpx; }
