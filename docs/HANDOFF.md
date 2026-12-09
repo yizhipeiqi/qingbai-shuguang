@@ -4,7 +4,7 @@
 
 ## 1. 仓库与版本
 
-- 仓库：`https://github.com/yizhipeiqi/qingbai-shuguang`（私有）
+- 仓库：`https://github.com/yizhipeiqi/qingbai-shuguang`（公开，任何人可查看 / 克隆 / Fork）
 - 默认分支：`main`
 - 稳定快照标签：`v0.1.0`（对应首批完整可运行版本）
 - 克隆：

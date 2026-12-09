@@ -17,7 +17,7 @@
 
 ## 快速开始
 
-> 仓库地址：https://github.com/yizhipeiqi/qingbai-shuguang （私有仓库，仅账号持有者及被邀请的协作者可见）
+> 仓库地址：https://github.com/yizhipeiqi/qingbai-shuguang （公开仓库，任何人可查看、克隆与共建）
 
 克隆仓库：
 
