@@ -1,68 +1,88 @@
-/* 首页样式 */
+/* 首页样式 · Apple/Feishu 风格 */
+
+/* 横幅统计 */
 .hero-stats {
   display: flex;
-  margin-top: 36rpx;
-  padding-top: 24rpx;
-  border-top: 1rpx solid rgba(255,255,255,.18);
+  margin-top: 40rpx;
+  position: relative;
+  z-index: 1;
 }
-.hstat { flex: 1; display: flex; flex-direction: column; align-items: center; }
-.hs-num { font-size: 40rpx; font-weight: 700; color: #e8ce86; line-height: 1.2; }
-.hs-label { font-size: 22rpx; color: #cfe0d3; margin-top: 4rpx; }
-
-.module-grid { display: flex; flex-wrap: wrap; gap: 16rpx; }
-.module-card {
-  width: calc(50% - 8rpx);
-  box-sizing: border-box;
-  background: #fffdf8;
-  border: 1rpx solid #e2ddd0;
-  border-radius: 20rpx;
-  padding: 24rpx 22rpx;
+.hstat {
+  flex: 1;
   display: flex;
   flex-direction: column;
-  min-height: 210rpx;
+  align-items: center;
+  position: relative;
+}
+.hstat:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0; top: 8rpx;
+  width: 1rpx; height: 60rpx;
+  background: rgba(255, 255, 255, .22);
+}
+.hs-num { font-size: 42rpx; font-weight: 700; color: #F0DC9E; line-height: 1.2; }
+.hs-label { font-size: 21rpx; color: rgba(255, 255, 255, .78); margin-top: 6rpx; }
+
+/* 四大模块 · 2 列卡片 */
+.module-grid { display: flex; flex-wrap: wrap; gap: 18rpx; }
+.module-card {
+  width: calc(50% - 9rpx);
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border-radius: 22rpx;
+  padding: 26rpx 24rpx 22rpx;
+  display: flex;
+  flex-direction: column;
+  min-height: 224rpx;
+  box-shadow: 0 4rpx 20rpx rgba(31, 35, 41, .06);
 }
 .module-icon {
-  width: 64rpx; height: 64rpx; border-radius: 16rpx;
+  width: 72rpx; height: 72rpx; border-radius: 20rpx;
   display: flex; align-items: center; justify-content: center;
-  font-size: 32rpx; margin-bottom: 14rpx;
+  font-size: 34rpx; margin-bottom: 16rpx;
 }
-.module-icon.green { background: #e7f2ea; }
-.module-icon.gold { background: #f8efd6; }
-.module-icon.blue { background: #e8f1f7; }
-.module-icon.brown { background: #f3ece3; }
-.module-name { font-size: 28rpx; font-weight: 700; color: #16251d; line-height: 1.4; }
-.module-desc { font-size: 22rpx; color: #8a958d; line-height: 1.5; margin-top: 8rpx; flex: 1; }
-.module-link { font-size: 22rpx; color: #256b47; font-weight: 600; margin-top: 10rpx; }
+.module-icon.green { background: #E8F5EE; }
+.module-icon.gold { background: #FBF2DC; }
+.module-icon.blue { background: #E9F2F8; }
+.module-icon.brown { background: #F6EEE6; }
+.module-name { font-size: 29rpx; font-weight: 700; color: #1F2329; line-height: 1.4; }
+.module-desc { font-size: 22rpx; color: #8F959E; line-height: 1.55; margin-top: 8rpx; flex: 1; }
+.module-link { font-size: 22rpx; color: #14714E; font-weight: 600; margin-top: 12rpx; }
 
+/* 古柏精选 · 横向滚动 */
 .cypress-scroll { white-space: nowrap; width: 100%; }
 .cypress-mini {
   display: inline-block;
-  width: 240rpx;
-  margin-right: 16rpx;
+  width: 250rpx;
+  margin-right: 18rpx;
   vertical-align: top;
-  background: #fffdf8;
-  border: 1rpx solid #e2ddd0;
-  border-radius: 16rpx;
-  padding: 12rpx;
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 14rpx;
   overflow: hidden;
+  box-shadow: 0 4rpx 20rpx rgba(31, 35, 41, .06);
 }
-.cypress-thumb { height: 150rpx; font-size: 32rpx; }
-.cm-name { display: block; font-size: 27rpx; font-weight: 700; color: #16251d; margin-top: 12rpx; }
-.cm-meta { display: block; font-size: 20rpx; color: #8a958d; margin-top: 4rpx; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.cypress-thumb { height: 156rpx; font-size: 34rpx; border-radius: 14rpx; }
+.cm-name { display: block; font-size: 28rpx; font-weight: 700; color: #1F2329; margin-top: 14rpx; }
+.cm-meta { display: block; font-size: 20rpx; color: #8F959E; margin-top: 4rpx; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 
-.post-mini { display: flex; align-items: flex-start; gap: 14rpx; padding: 16rpx 0; border-bottom: 1rpx dashed #e2ddd0; }
-.post-mini:last-child { border-bottom: none; }
-.pm-dot { color: #d0a437; font-size: 32rpx; line-height: 1; }
-.pm-title { display: block; font-size: 26rpx; font-weight: 600; color: #24382c; }
-.pm-meta { display: block; font-size: 21rpx; color: #9aa69d; margin-top: 4rpx; }
+/* 社区新声 · 分组列表 */
+.post-mini { display: flex; align-items: flex-start; gap: 16rpx; padding: 20rpx 0; border-bottom: 1rpx solid #F0F1F3; }
+.post-mini:last-child { border-bottom: none; padding-bottom: 4rpx; }
+.pm-dot { color: #C99A2E; font-size: 34rpx; line-height: 1; margin-top: 2rpx; }
+.pm-title { display: block; font-size: 27rpx; font-weight: 600; color: #1F2329; }
+.pm-meta { display: block; font-size: 21rpx; color: #8F959E; margin-top: 6rpx; }
 
+/* 底部行动卡 */
 .cta-banner {
-  margin-top: 36rpx;
-  background: linear-gradient(120deg, #123b27, #2f8759);
-  border-radius: 24rpx;
-  padding: 40rpx 32rpx;
+  margin-top: 40rpx;
+  background: linear-gradient(135deg, #0E5238, #1E9668);
+  border-radius: 28rpx;
+  padding: 44rpx 36rpx;
   text-align: center;
+  box-shadow: 0 12rpx 32rpx rgba(14, 82, 56, .2);
 }
 .cta-title { display: block; font-size: 34rpx; font-weight: 700; color: #fff; }
-.cta-sub { display: block; font-size: 24rpx; color: #cfe0d3; margin-top: 8rpx; }
-.cta-btn { margin-top: 24rpx; }
+.cta-sub { display: block; font-size: 23rpx; color: rgba(255, 255, 255, .8); margin-top: 10rpx; }
+.cta-btn { margin-top: 26rpx; }

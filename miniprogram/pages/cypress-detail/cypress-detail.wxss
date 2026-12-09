@@ -1,15 +1,38 @@
-.detail-cover { height: 360rpx; font-size: 60rpx; border-radius: 0 0 24rpx 24rpx; }
-.detail-name { display: block; font-size: 44rpx; font-weight: 700; font-family: serif; color: #16251d; margin: 20rpx 0 6rpx; }
-.detail-loc { display: block; font-size: 24rpx; color: #8a958d; }
-.detail-grid { display: flex; flex-wrap: wrap; margin: 24rpx 0; padding: 20rpx 0; border-top: 1rpx solid #e2ddd0; border-bottom: 1rpx solid #e2ddd0; }
-.dcell { width: 50%; display: flex; flex-direction: column; padding: 10rpx 0; }
-.dc-label { font-size: 22rpx; color: #9aa69d; }
-.dc-value { font-size: 28rpx; font-weight: 600; color: #345040; margin-top: 4rpx; }
-.detail-label { display: block; font-size: 28rpx; font-weight: 700; color: #16251d; margin-bottom: 12rpx; }
-.detail-desc { display: block; font-size: 26rpx; line-height: 2; color: #345040; }
-.tag-row { margin-top: 20rpx; }
-.guide-row { padding: 12rpx 0 20rpx; }
-.play-btn { width: 60rpx; height: 60rpx; border-radius: 50%; background: #1b5136; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 24rpx; }
-.guide-title { display: block; font-size: 27rpx; font-weight: 600; color: #24382c; }
+/* 古柏档案详情 · Apple/Feishu 风格 */
+
+.detail-cover {
+  height: 380rpx; font-size: 64rpx;
+  border-radius: 24rpx;
+  box-shadow: 0 8rpx 24rpx rgba(14, 82, 56, .16);
+}
+.detail-name { display: block; font-size: 44rpx; font-weight: 700; font-family: "Songti SC", serif; color: #1F2329; margin: 28rpx 4rpx 8rpx; }
+.detail-loc { display: block; font-size: 24rpx; color: #8F959E; margin: 0 4rpx; }
+
+/* 参数网格 · 浅灰底单元格 */
+.detail-grid { display: flex; flex-wrap: wrap; gap: 16rpx; margin: 28rpx 0 8rpx; }
+.dcell {
+  width: calc(50% - 8rpx); box-sizing: border-box;
+  display: flex; flex-direction: column;
+  padding: 20rpx 22rpx; border-radius: 16rpx;
+  background: #F7F8FA;
+}
+.dc-label { font-size: 21rpx; color: #8F959E; }
+.dc-value { font-size: 28rpx; font-weight: 600; color: #1F2329; margin-top: 6rpx; }
+
+.detail-label { display: block; font-size: 28rpx; font-weight: 700; color: #1F2329; margin: 28rpx 0 14rpx; }
+.detail-desc { display: block; font-size: 27rpx; line-height: 1.9; color: #4E5359; }
+.tag-row { margin-top: 22rpx; }
+
+/* 语音导览卡 */
+.guide-row { padding: 8rpx 0 22rpx; }
+.play-btn {
+  width: 64rpx; height: 64rpx; border-radius: 50%;
+  background: linear-gradient(135deg, #14714E, #2EAF7A); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 24rpx;
+  box-shadow: 0 4rpx 12rpx rgba(20, 113, 78, .24);
+}
+.guide-title { display: block; font-size: 27rpx; font-weight: 600; color: #1F2329; }
 .guide-btn { width: 100%; margin-top: 8rpx; }
-.actions { margin-top: 24rpx; }
+
+/* 底部操作 */
+.actions { margin: 28rpx 0 8rpx; }

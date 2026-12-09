@@ -1,36 +1,50 @@
+/* 个人中心 · Apple/Feishu 风格 */
+
 .profile-hero {
-  background: linear-gradient(135deg, #123b27, #2f8759);
-  border-radius: 24rpx;
-  padding: 32rpx;
+  background: linear-gradient(135deg, #0E5238 0%, #14714E 55%, #1E9668 100%);
+  border-radius: 28rpx;
+  padding: 40rpx 32rpx;
   display: flex;
-  gap: 24rpx;
+  gap: 26rpx;
   align-items: center;
+  box-shadow: 0 12rpx 32rpx rgba(14, 82, 56, .22);
 }
-.profile-avatar { width: 100rpx; height: 100rpx; font-size: 40rpx; border: 4rpx solid rgba(255,255,255,.5); }
-.profile-name { display: block; font-size: 34rpx; font-weight: 700; color: #fff; }
+.profile-avatar { width: 108rpx; height: 108rpx; font-size: 42rpx; border: 4rpx solid rgba(255,255,255,.55); }
+.profile-name { display: block; font-size: 36rpx; font-weight: 700; color: #fff; }
 .level-badge {
-  display: inline-block; font-size: 20rpx; color: #e8ce86;
-  background: rgba(232,206,134,.18); border-radius: 999rpx;
-  padding: 2rpx 14rpx; margin-top: 6rpx;
+  display: inline-block; font-size: 20rpx; color: #F5E3A8;
+  background: rgba(245,227,168,.18); border-radius: 999rpx;
+  padding: 4rpx 16rpx; margin-top: 10rpx;
 }
-.profile-bio { display: block; font-size: 22rpx; color: #cfe0d3; margin-top: 8rpx; line-height: 1.5; }
+.profile-bio { display: block; font-size: 22rpx; color: rgba(255,255,255,.8); margin-top: 10rpx; line-height: 1.5; }
 
-.stat-grid { display: flex; margin-top: 24rpx; background: #fffdf8; border: 1rpx solid #e2ddd0; border-radius: 20rpx; padding: 24rpx 0; }
-.stat-cell { flex: 1; display: flex; flex-direction: column; align-items: center; border-right: 1rpx solid #f1ede2; }
+/* 数据统计 */
+.stat-grid {
+  display: flex; margin-top: 24rpx; background: #FFFFFF;
+  border-radius: 24rpx; padding: 30rpx 0;
+  box-shadow: 0 4rpx 20rpx rgba(31, 35, 41, .06);
+}
+.stat-cell { flex: 1; display: flex; flex-direction: column; align-items: center; border-right: 1rpx solid #F0F1F3; }
 .stat-cell:last-child { border-right: none; }
-.sc-num { font-size: 36rpx; font-weight: 700; color: #256b47; font-family: serif; }
-.sc-label { font-size: 21rpx; color: #8a958d; margin-top: 4rpx; }
+.sc-num { font-size: 38rpx; font-weight: 700; color: #14714E; }
+.sc-label { font-size: 21rpx; color: #8F959E; margin-top: 6rpx; }
 
-.xp-card { background: #fffdf8; border: 1rpx solid #e2ddd0; border-radius: 20rpx; padding: 24rpx; margin-top: 20rpx; }
-.progress { height: 12rpx; border-radius: 999rpx; background: #f1ede2; overflow: hidden; margin-top: 12rpx; }
-.progress-bar { height: 100%; border-radius: 999rpx; background: linear-gradient(90deg, #2f8759, #d0a437); }
-.text-green { color: #256b47; }
+/* 成长值 */
+.xp-card { background: #FFFFFF; border-radius: 24rpx; padding: 28rpx; margin-top: 20rpx; box-shadow: 0 4rpx 20rpx rgba(31, 35, 41, .06); }
+.progress { height: 14rpx; border-radius: 999rpx; background: #EFF0F1; overflow: hidden; margin-top: 16rpx; }
+.progress-bar { height: 100%; border-radius: 999rpx; background: linear-gradient(90deg, #14714E, #2EAF7A); }
+.text-green { color: #14714E; font-weight: 600; }
 
-.menu-card { padding: 12rpx 24rpx; }
-.menu-group-title { font-size: 24rpx; color: #8a958d; font-weight: 600; padding: 12rpx 0 8rpx; border-bottom: 1rpx dashed #e2ddd0; }
-.menu-item { display: flex; align-items: center; gap: 16rpx; padding: 20rpx 0; border-bottom: 1rpx solid #f5f2ea; }
+/* 分组菜单 · iOS 设置列表 */
+.menu-card { padding: 8rpx 28rpx; }
+.menu-group-title { font-size: 22rpx; color: #8F959E; font-weight: 600; padding: 20rpx 0 10rpx; }
+.menu-item { display: flex; align-items: center; gap: 18rpx; padding: 22rpx 0; border-bottom: 1rpx solid #F0F1F3; }
 .menu-item:last-child { border-bottom: none; }
-.menu-icon { font-size: 32rpx; }
-.menu-text { font-size: 28rpx; color: #24382c; }
-.menu-arrow { font-size: 36rpx; color: #b5beb7; }
-.footer-note { text-align: center; font-size: 21rpx; color: #9aa69d; margin-top: 32rpx; }
+.menu-icon {
+  width: 56rpx; height: 56rpx; border-radius: 16rpx;
+  display: flex; align-items: center; justify-content: center;
+  background: #E8F5EE; font-size: 28rpx; flex-shrink: 0;
+}
+.menu-text { font-size: 28rpx; color: #1F2329; }
+.menu-arrow { font-size: 38rpx; color: #C9CDD4; }
+.footer-note { text-align: center; font-size: 20rpx; color: #A5ABB3; margin-top: 40rpx; }

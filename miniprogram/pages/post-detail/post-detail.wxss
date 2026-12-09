@@ -1,22 +1,32 @@
-.pd-author { display: block; font-size: 27rpx; font-weight: 600; color: #24382c; }
-.pd-title { display: block; font-size: 38rpx; font-weight: 700; color: #16251d; line-height: 1.45; margin: 24rpx 0 16rpx; }
-.pd-content { display: block; font-size: 28rpx; line-height: 2; color: #345040; white-space: pre-wrap; }
-.tag-row { margin-top: 20rpx; }
-.actions { margin-top: 28rpx; padding-top: 20rpx; border-top: 1rpx solid #e2ddd0; }
-.like-btn { background: #fbecea; color: #c0453b; }
-.like-btn.liked { background: #c0453b; color: #fff; }
-.pd-label { display: block; font-size: 30rpx; font-weight: 700; color: #16251d; margin-bottom: 12rpx; }
-.comment { display: flex; gap: 16rpx; padding: 20rpx 0; border-bottom: 1rpx dashed #e2ddd0; }
+/* 帖子详情 · Apple/Feishu 风格 */
+
+.pd-author { display: block; font-size: 27rpx; font-weight: 600; color: #1F2329; }
+.pd-title { display: block; font-size: 40rpx; font-weight: 700; color: #1F2329; line-height: 1.45; margin: 28rpx 0 18rpx; }
+.pd-content { display: block; font-size: 28rpx; line-height: 1.95; color: #4E5359; white-space: pre-wrap; }
+.tag-row { margin-top: 24rpx; }
+
+/* 互动操作 */
+.actions { margin-top: 30rpx; padding-top: 24rpx; border-top: 1rpx solid #F0F1F3; }
+.like-btn { background: #FDECEB; color: #D54941; }
+.like-btn.liked { background: linear-gradient(135deg, #E8554B, #D54941); color: #fff; box-shadow: 0 6rpx 16rpx rgba(213, 73, 65, .24); }
+
+/* 评论区 */
+.pd-label { display: block; font-size: 30rpx; font-weight: 700; color: #1F2329; margin-bottom: 8rpx; }
+.comment { display: flex; gap: 18rpx; padding: 22rpx 0; border-bottom: 1rpx solid #F0F1F3; }
 .comment:last-child { border-bottom: none; }
-.cm-author { font-size: 25rpx; font-weight: 600; color: #24382c; }
-.cm-text { display: block; font-size: 26rpx; color: #345040; line-height: 1.7; margin-top: 6rpx; }
+.cm-author { font-size: 25rpx; font-weight: 600; color: #1F2329; }
+.cm-text { display: block; font-size: 26rpx; color: #4E5359; line-height: 1.7; margin-top: 8rpx; }
+
+/* 底部评论输入栏 */
 .comment-bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
   display: flex; gap: 16rpx; align-items: center;
-  padding: 16rpx 28rpx; background: #fffdf8; border-top: 1rpx solid #e2ddd0;
+  padding: 18rpx 28rpx calc(18rpx + env(safe-area-inset-bottom));
+  background: #FFFFFF; border-top: 1rpx solid #EFF0F1;
+  box-shadow: 0 -4rpx 20rpx rgba(31, 35, 41, .05);
 }
 .comment-input {
-  flex: 1; padding: 14rpx 20rpx; border: 1rpx solid #cfc8b7;
-  border-radius: 999rpx; font-size: 26rpx; background: #f8f5ed;
+  flex: 1; min-width: 0; padding: 16rpx 24rpx;
+  border-radius: 999rpx; font-size: 26rpx; background: #F4F5F7;
 }
-.btn-sm { padding: 12rpx 28rpx; font-size: 26rpx; }
+.btn-sm { padding: 14rpx 32rpx; font-size: 26rpx; }

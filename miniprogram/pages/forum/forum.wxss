@@ -1,36 +1,45 @@
-.board-scroll { white-space: nowrap; width: 100%; margin: 24rpx 0 20rpx; }
+/* 社区论坛 · Apple/Feishu 风格 */
+
+/* 板块筛选胶囊 */
+.board-scroll { white-space: nowrap; width: 100%; margin: 26rpx 0 20rpx; }
 .board-chip {
-  display: inline-block; padding: 8rpx 24rpx; margin-right: 12rpx;
-  border-radius: 999rpx; border: 1rpx solid #e2ddd0;
-  background: #fffdf8; color: #6f7c72; font-size: 24rpx;
+  display: inline-block; padding: 10rpx 28rpx; margin-right: 14rpx;
+  border-radius: 999rpx; background: #FFFFFF;
+  color: #646A73; font-size: 23rpx; font-weight: 500;
+  box-shadow: 0 2rpx 10rpx rgba(31, 35, 41, .04);
 }
-.board-chip.active { background: #1b5136; border-color: #1b5136; color: #fff; font-weight: 600; }
+.board-chip.active { background: #14714E; color: #fff; font-weight: 600; box-shadow: 0 6rpx 16rpx rgba(20, 113, 78, .24); }
 
-.post-card { padding: 24rpx; }
-.post-title { display: block; font-size: 30rpx; font-weight: 600; color: #16251d; line-height: 1.5; margin: 12rpx 0 6rpx; }
-.post-excerpt { display: block; font-size: 24rpx; color: #8a958d; line-height: 1.6; margin-bottom: 16rpx; }
-.post-foot { padding-top: 14rpx; border-top: 1rpx dashed #e2ddd0; }
-.post-metrics { gap: 16rpx; }
+/* 帖子卡 */
+.post-card { padding: 26rpx; }
+.post-title { display: block; font-size: 31rpx; font-weight: 700; color: #1F2329; line-height: 1.5; margin: 14rpx 0 8rpx; }
+.post-excerpt { display: block; font-size: 24rpx; color: #8F959E; line-height: 1.6; margin-bottom: 18rpx; }
+.post-foot { padding-top: 18rpx; border-top: 1rpx solid #F0F1F3; }
+.post-metrics { gap: 18rpx; }
 
+/* 悬浮发布按钮 */
 .floating-btn {
-  position: fixed; right: 32rpx; bottom: 48rpx;
-  box-shadow: 0 8rpx 24rpx rgba(27,81,54,.3); padding: 16rpx 32rpx;
+  position: fixed; right: 32rpx; bottom: 56rpx;
+  box-shadow: 0 10rpx 28rpx rgba(20, 113, 78, .36);
+  padding: 20rpx 36rpx; z-index: 20;
 }
 .floating-btn::after { border: none; }
 
-.mask { position: fixed; inset: 0; background: rgba(13,43,28,.5); z-index: 100; }
+/* 发布弹层 · iOS 风格 */
+.mask { position: fixed; left: 0; right: 0; top: 0; bottom: 0; background: rgba(15, 23, 20, .48); z-index: 100; }
 .sheet {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 101;
-  background: #fffdf8; border-radius: 32rpx 32rpx 0 0;
-  padding: 32rpx 32rpx 48rpx; max-height: 85vh; overflow-y: auto;
+  background: #FFFFFF; border-radius: 36rpx 36rpx 0 0;
+  padding: 36rpx 36rpx 60rpx; max-height: 85vh; overflow-y: auto;
+  box-shadow: 0 -8rpx 40rpx rgba(31, 35, 41, .12);
 }
-.sheet-title { display: block; font-size: 32rpx; font-weight: 700; color: #16251d; margin-bottom: 24rpx; }
-.field { margin-bottom: 20rpx; }
-.field-label { display: block; font-size: 24rpx; font-weight: 600; color: #345040; margin-bottom: 8rpx; }
+.sheet-title { display: block; font-size: 34rpx; font-weight: 700; color: #1F2329; margin-bottom: 28rpx; }
+.field { margin-bottom: 24rpx; }
+.field-label { display: block; font-size: 23rpx; font-weight: 600; color: #646A73; margin-bottom: 10rpx; }
 .field-input, .field-textarea, .picker-view {
   width: 100%; box-sizing: border-box;
-  padding: 16rpx 20rpx; border: 1rpx solid #cfc8b7; border-radius: 12rpx;
-  background: #fff; font-size: 26rpx; color: #16251d;
+  padding: 18rpx 22rpx; border-radius: 14rpx;
+  background: #F7F8FA; font-size: 26rpx; color: #1F2329;
 }
-.field-textarea { min-height: 180rpx; line-height: 1.6; }
-.sheet-actions { margin-top: 24rpx; }
+.field-textarea { min-height: 200rpx; line-height: 1.6; }
+.sheet-actions { margin-top: 28rpx; }
