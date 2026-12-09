@@ -30,6 +30,19 @@ Page({
         const cats = ['全部'];
         all.forEach(c => { if (cats.indexOf(c.cat) < 0) cats.push(c.cat); });
         this.setData({ all, cats, filtered: all });
+
+        // 首页子模块入口带来的定位目标
+        const focus = app.globalData.cypressFocus;
+        if (focus) {
+            app.globalData.cypressFocus = null;
+            const sel = focus === 'audio' ? '#audio-section' : '#archive-section';
+            const names = {
+                audio: '语音导览', courses: '研学课程', knowledge: '知识库',
+                scripts: '讲解词库', team: '团队档案', culture: '文化长廊', archive: '古柏档案',
+            };
+            wx.showToast({ title: (names[focus] || '') + ' · 已为你定位', icon: 'none' });
+            setTimeout(() => { wx.pageScrollTo({ selector: sel, duration: 300 }); }, 200);
+        }
     },
 
     setCat(e) {
@@ -51,11 +64,11 @@ Page({
     onFeature(e) {
         const key = e.currentTarget.dataset.key;
         if (key === 'archive') {
-            wx.showToast({ title: '已定位到古柏档案', icon: 'none' });
+            wx.pageScrollTo({ selector: '#archive-section', duration: 300 });
             return;
         }
         if (key === 'audio') {
-            wx.showToast({ title: '下滑查看语音导览', icon: 'none' });
+            wx.pageScrollTo({ selector: '#audio-section', duration: 300 });
             return;
         }
         if (key === 'community') {

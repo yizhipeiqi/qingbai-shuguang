@@ -4,6 +4,7 @@
     "pages/cypress/cypress",
     "pages/forum/forum",
     "pages/profile/profile",
+    "pages/opensource/opensource",
     "pages/cypress-detail/cypress-detail",
     "pages/post-detail/post-detail"
   ],

@@ -1,4 +1,11 @@
 <view class="page">
+  <!-- 顶部文字导航（网页式） -->
+  <scroll-view scroll-x class="top-nav">
+    <view class="nav-inner">
+      <view class="nav-item {{navActive === item.key ? 'active' : ''}}" wx:for="{{navItems}}" wx:key="key" data-key="{{item.key}}" bindtap="onNav">{{item.name}}</view>
+    </view>
+  </scroll-view>
+
   <!-- 品牌横幅 -->
   <view class="hero-banner">
     <text class="hero-eyebrow">青少年护柏 · 数字传承平台</text>
@@ -30,6 +37,16 @@
         <image wx:if="{{item.img}}" class="module-img" src="{{item.img}}" mode="aspectFill" />
         <view wx:else class="ph {{item.tone}} module-ph">{{item.icon}}</view>
       </view>
+    </view>
+  </view>
+
+  <!-- 更多板块入口（首页没有的子模块） -->
+  <view class="section-title">更多板块<text class="section-sub">发现更多精彩</text></view>
+  <view class="more-grid">
+    <view class="more-item" wx:for="{{moreItems}}" wx:key="key" data-key="{{item.key}}" bindtap="goMore">
+      <view class="more-icon">{{item.icon}}</view>
+      <text class="more-name">{{item.name}}</text>
+      <text class="more-desc">{{item.desc}}</text>
     </view>
   </view>
 

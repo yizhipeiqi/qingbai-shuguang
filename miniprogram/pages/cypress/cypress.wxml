@@ -14,7 +14,7 @@
   </view>
 
   <!-- 分类筛选 -->
-  <view class="section-title">古柏档案<text class="section-sub">共 {{filtered.length}} 株</text></view>
+  <view id="archive-section" class="section-title">古柏档案<text class="section-sub">共 {{filtered.length}} 株</text></view>
   <scroll-view scroll-x class="cat-scroll">
     <view class="cat-chip {{cat === item ? 'active' : ''}}" wx:for="{{cats}}" wx:key="*this" data-cat="{{item}}" bindtap="setCat">{{item}}</view>
   </scroll-view>
@@ -43,7 +43,7 @@
   </view>
 
   <!-- 语音导览推荐 -->
-  <view class="section-title">语音导览<text class="section-sub">边走边听</text></view>
+  <view id="audio-section" class="section-title">语音导览<text class="section-sub">边走边听</text></view>
   <view class="card">
     <view class="audio-item" wx:for="{{audios}}" wx:key="id">
       <view class="play-btn" data-id="{{item.id}}" bindtap="playAudio">▶</view>

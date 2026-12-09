@@ -1,0 +1,41 @@
+<view class="page">
+  <view class="hero-banner">
+    <text class="hero-eyebrow">代码公开 · 协同开发 · 持续迭代</text>
+    <text class="hero-title">开源共建</text>
+    <text class="hero-sub">让技术成为文化传承的接力棒。所有代码公开可查看，欢迎 Fork、提 Issue 与 Pull Request。</text>
+    <button class="btn btn-gold repo-btn" bindtap="copyRepo">复制仓库地址</button>
+  </view>
+
+  <view class="section-title">参与中的项目<text class="section-sub">共 {{repos.length}} 个</text></view>
+  <view class="card repo-card" wx:for="{{repos}}" wx:key="name">
+    <view class="repo-head">
+      <view class="repo-icon">💻</view>
+      <view class="grow">
+        <text class="repo-name">{{item.name}}</text>
+        <text class="repo-path">yizhipeiqi / {{item.name}}</text>
+      </view>
+    </view>
+    <text class="repo-desc">{{item.desc}}</text>
+    <view class="repo-foot">
+      <text class="lang-dot">● {{item.lang}}</text>
+      <text>★ {{item.stars}}　⑂ {{item.forks}}</text>
+    </view>
+  </view>
+
+  <view class="section-title">如何参与共建<text class="section-sub">四种方式</text></view>
+  <view class="card">
+    <view class="step-item" wx:for="{{steps}}" wx:key="num">
+      <view class="step-num">{{item.num}}</view>
+      <view class="grow">
+        <text class="step-title">{{item.title}}</text>
+        <text class="step-desc">{{item.desc}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="cta-banner">
+    <text class="cta-title">有想法，就说出来</text>
+    <text class="cta-sub">到社区论坛提出你的建议，一起把平台做得更好。</text>
+    <button class="btn btn-gold cta-btn" bindtap="goForum">前往社区论坛</button>
+  </view>
+</view>
