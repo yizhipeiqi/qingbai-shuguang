@@ -23,7 +23,17 @@ App({
     // 首次启动时写入演示种子数据（与 Web 主站数据结构一致）
     ensureSeed() {
         const exist = wx.getStorageSync(SEED_KEY);
-        if (exist) return;
+        if (exist) {
+            if (!exist.activities || !exist.activities.length) {
+                exist.activities = [
+                    { id: 'ac1', date: '2026-10-18', title: '秋季翠云廊巡护行动', desc: '24 名志愿者完成 12 株古柏巡护，记录树干与周边环境。', team: '护柏小队', members: 24 },
+                    { id: 'ac2', date: '2026-09-27', title: '「一棵树的中国史」研学营', desc: '3 所小学 86 名学生参与，完成观察记录与创作。', team: '研学讲解队', members: 86 },
+                    { id: 'ac3', date: '2026-08-12', title: '讲解员训练营第二期结营', desc: '18 名青少年通过考核，成为正式古柏讲解员。', team: '讲解队', members: 18 }
+                ];
+                wx.setStorageSync(SEED_KEY, exist);
+            }
+            return;
+        }
         const seed = {
             user: { name: '青柏志愿者', bio: '热爱古树文化，参与蜀道古柏讲解与研学活动。', level: '绿柏·二级', xp: 680, joined: '2025-09-12' },
             stats: { talks: 24, students: 860, courses: 3 },
@@ -49,6 +59,11 @@ App({
                 { id: 'p3', board: 'study', author: '研学小队长', title: '带初中生做蜀道古柏研学的三点体会', excerpt: '把"树龄"讲成"时间胶囊"效果特别好，孩子们听得非常投入。', content: '这次带了 42 名初中生走翠云廊，有几点体会想分享：\n\n第一，把"树龄"讲成"时间胶囊"效果特别好。\n第二，让他们自己找"最像三国人物的树"，主动性立刻就上来了。\n第三，末尾留 10 分钟让他们写一句给古柏的话，收尾特别打动人。', views: 152, likes: 21, liked: true, date: '2026-11-25', comments: 3 },
                 { id: 'p4', board: 'dev', author: '开源小柏', title: '认领任务：语音导览想加"连续播放"功能', excerpt: '目前的语音导览是一条一条播放，研学带队时不太方便。想做一个连续播放列表，有同学一起做吗？', content: '目前的语音导览是一条一条播放，研学带队时不太方便。\n\n想做一个连续播放列表：\n· 点击"播放全部"后依次播放\n· 支持暂停、跳过\n· 显示当前进度\n\n有兴趣的请在楼下留言认领～', views: 128, likes: 16, liked: false, date: '2026-11-24', comments: 4 },
                 { id: 'p5', board: 'idea', author: '一棵小树', title: '建议：增加古柏"身份证卡片"可分享', excerpt: '如果能把古柏档案生成一张漂亮的图片卡片，扫码就能看详情，会不会更利于传播？', content: '建议增加"古柏身份证卡片"功能：\n\n· 自动生成一张竖版图片\n· 包含古柏名称、树龄、位置与一句介绍\n· 带二维码，扫码直达数字档案\n\n这样每次研学和活动后，同学们都可以把喜欢的古柏"带回家"。', views: 231, likes: 37, liked: false, date: '2026-11-23', comments: 6 },
+            ],
+            activities: [
+                { id: 'ac1', date: '2026-10-18', title: '秋季翠云廊巡护行动', desc: '24 名志愿者完成 12 株古柏巡护，记录树干与周边环境。', team: '护柏小队', members: 24 },
+                { id: 'ac2', date: '2026-09-27', title: '「一棵树的中国史」研学营', desc: '3 所小学 86 名学生参与，完成观察记录与创作。', team: '研学讲解队', members: 86 },
+                { id: 'ac3', date: '2026-08-12', title: '讲解员训练营第二期结营', desc: '18 名青少年通过考核，成为正式古柏讲解员。', team: '讲解队', members: 18 }
             ],
             favorites: ['cy1', 'cy4'],
         };
