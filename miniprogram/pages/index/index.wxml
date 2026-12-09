@@ -11,14 +11,12 @@
     </view>
   </view>
 
-  <!-- 四大模块 -->
+  <!-- 四大模块 · 横排四宫格 -->
   <view class="section-title">四大模块<text class="section-sub">一体传承</text></view>
   <view class="module-grid">
     <view class="module-card" wx:for="{{modules}}" wx:key="key" data-key="{{item.key}}" bindtap="goTab">
       <view class="module-icon {{item.tone}}">{{item.icon}}</view>
       <text class="module-name">{{item.name}}</text>
-      <text class="module-desc">{{item.desc}}</text>
-      <text class="module-link">{{item.link}} ›</text>
     </view>
   </view>
 
